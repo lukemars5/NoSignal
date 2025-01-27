@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 [RequireComponent(typeof(CharacterController))]
@@ -10,8 +11,8 @@ public class Player : MonoBehaviour
     public float gravity = 10f;
     public float lookSpeed = 2f;
     public float lookXLimit = 45f;
-    public float defaultHeight = 2f;
-    public float crouchHeight = 1f;
+    public float defaultHeight = 1f;
+    public float crouchHeight = 0.8f;
     public float crouchSpeed = 3f;
 
     private Vector3 moveDirection = Vector3.zero;
