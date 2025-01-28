@@ -4,7 +4,8 @@ using UnityEngine;
 
 public class PlayerRaycast : MonoBehaviour
 {
-    public GameObject crosshair;
+    public GameObject openText;
+    public GameObject closeText;
     public float interactionDistance;
     public LayerMask layers;
 
@@ -15,7 +16,7 @@ public class PlayerRaycast : MonoBehaviour
         {
             if (hit.collider.gameObject.GetComponent<Door>())
             {
-                crosshair.SetActive(true);
+                openText.SetActive(true);
                 if (Input.GetKeyDown(KeyCode.E))
                 {
                     hit.collider.gameObject.GetComponent<Door>().openClose();
@@ -23,12 +24,12 @@ public class PlayerRaycast : MonoBehaviour
             }
             else
             {
-                crosshair.SetActive(false);
+                openText.SetActive(false);
             }
         }
         else
         {
-            crosshair.SetActive(false);
+            openText.SetActive(false);
         }
     }
 }

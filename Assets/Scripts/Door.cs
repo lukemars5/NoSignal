@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Door : MonoBehaviour
 {   
-  bool toggle;
+  public bool toggle;
   public Animator animator;
  
   public void openClose()
