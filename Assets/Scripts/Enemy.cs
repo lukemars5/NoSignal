@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
-	[SerializeField] private float moveSpeed;
+	[SerializeField] private float moveSpeed = 1.0f;
 	[SerializeField] private Transform[] startPositions;
 	[SerializeField] private Transform[] endPositions;
 
