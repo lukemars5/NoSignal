@@ -658,6 +658,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0b9c78997e82c0148ac59cf7c5dd741e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  playerInput: {fileID: 220680934}
   openText: {fileID: 589642014}
   closeText: {fileID: 0}
   interactionDistance: 3
