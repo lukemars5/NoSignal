@@ -1,7 +1,5 @@
-using System.Collections;
-using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(CharacterController))]
 public class Player : MonoBehaviour
@@ -17,26 +15,34 @@ public class Player : MonoBehaviour
     private Vector3 moveDirection = Vector3.zero;
     private float rotationX = 0;
     private CharacterController characterController;
+    private PlayerInput _playerInput;
+    private InputAction _moveAction;
+    private InputAction _lookAction;
+    private InputAction _crouchAction;
 
     private bool canMove = true;
 
-    void Start()
+    private void Awake()
     {
         characterController = GetComponent<CharacterController>();
+        _playerInput = GetComponent<PlayerInput>();
+        _moveAction = _playerInput.actions["Move"];
+        _lookAction = _playerInput.actions["Look"];
+        _crouchAction = _playerInput.actions["Crouch"];
+    }
+
+    void Start()
+    {
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
     }
 
     void Update()
     {
-        Vector3 forward = transform.TransformDirection(Vector3.forward);
-        Vector3 right = transform.TransformDirection(Vector3.right);
+        Vector2 moveInput = _moveAction.ReadValue<Vector2>();
+        moveDirection = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * walkSpeed;
 
-        float cursorSpeedX = canMove ? walkSpeed * Input.GetAxis("Vertical") : 0;
-        float cursorSpeedY = canMove ? walkSpeed * Input.GetAxis("Horizontal") : 0;
-        moveDirection = (forward*cursorSpeedX) + (right*cursorSpeedY);
-
-        if(Input.GetKey(KeyCode.LeftShift) && canMove)
+        if(_crouchAction.IsPressed() && canMove)
         {
             characterController.height = crouchHeight;
             walkSpeed = crouchSpeed;
@@ -48,13 +54,13 @@ public class Player : MonoBehaviour
         }
 
         characterController.Move(moveDirection * Time.deltaTime);
-
-        if (canMove)
+        
+        if (canMove && _lookAction.ReadValue<Vector2>() != Vector2.zero)
         {
-            rotationX += -Input.GetAxis("Mouse Y") * lookSpeed;
+            rotationX += -_lookAction.ReadValue<Vector2>().y * lookSpeed;
             rotationX = Mathf.Clamp(rotationX, -lookXLimit, lookXLimit);
             playerCamera.transform.localRotation = Quaternion.Euler(rotationX, 0, 0);
-            transform.rotation *= Quaternion.Euler(0, Input.GetAxis("Mouse X") * lookSpeed, 0);
+            transform.rotation *= Quaternion.Euler(0, _lookAction.ReadValue<Vector2>().x * lookSpeed, 0);
         }
     }
 }
