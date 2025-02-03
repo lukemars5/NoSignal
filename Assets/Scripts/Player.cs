@@ -6,7 +6,7 @@ public class Player : MonoBehaviour
 {
     public Camera playerCamera;
     public float walkSpeed = 6f;
-    public float lookSpeed = 2f;
+    public float lookSpeed = 0.1f;
     public float lookXLimit = 45;
     public float defaultHeight = 1f;
     public float crouchHeight = 0.5f;
