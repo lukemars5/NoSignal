@@ -11,6 +11,7 @@ public class Player : MonoBehaviour
     public float defaultHeight = 1f;
     public float crouchHeight = 0.5f;
     public float crouchSpeed = 3f;
+    public float gravity = 10f;
 
     private Vector3 moveDirection = Vector3.zero;
     private float rotationX = 0;
@@ -20,7 +21,7 @@ public class Player : MonoBehaviour
     private InputAction _lookAction;
     private InputAction _crouchAction;
 
-    private bool canMove = true;
+    public bool canMove = true;
 
     private void Awake()
     {
@@ -39,28 +40,31 @@ public class Player : MonoBehaviour
 
     void Update()
     {
-        Vector2 moveInput = _moveAction.ReadValue<Vector2>();
-        moveDirection = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * walkSpeed;
+        if (canMove)
+        {
+            Vector2 moveInput = _moveAction.ReadValue<Vector2>();
+            moveDirection = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * walkSpeed;
 
-        if(_crouchAction.IsPressed() && canMove)
-        {
-            characterController.height = crouchHeight;
-            walkSpeed = crouchSpeed;
-        }
-        else
-        {
-            characterController.height = defaultHeight;
-            walkSpeed = 6f;
-        }
+            if (_crouchAction.IsPressed())
+            {
+                characterController.height = crouchHeight;
+                walkSpeed = crouchSpeed;
+            }
+            else
+            {
+                characterController.height = defaultHeight;
+                walkSpeed = 6f;
+            }
 
-        characterController.Move(moveDirection * Time.deltaTime);
-        
-        if (canMove && _lookAction.ReadValue<Vector2>() != Vector2.zero)
-        {
-            rotationX += -_lookAction.ReadValue<Vector2>().y * lookSpeed;
-            rotationX = Mathf.Clamp(rotationX, -lookXLimit, lookXLimit);
-            playerCamera.transform.localRotation = Quaternion.Euler(rotationX, 0, 0);
-            transform.rotation *= Quaternion.Euler(0, _lookAction.ReadValue<Vector2>().x * lookSpeed, 0);
+            characterController.Move(moveDirection * Time.deltaTime);
+
+            if (_lookAction.ReadValue<Vector2>() != Vector2.zero)
+            {
+                rotationX += -_lookAction.ReadValue<Vector2>().y * lookSpeed;
+                rotationX = Mathf.Clamp(rotationX, -lookXLimit, lookXLimit);
+                playerCamera.transform.localRotation = Quaternion.Euler(rotationX, 0, 0);
+                transform.rotation *= Quaternion.Euler(0, _lookAction.ReadValue<Vector2>().x * lookSpeed, 0);
+            }
         }
     }
 }

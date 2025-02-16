@@ -5,19 +5,22 @@ using UnityEngine;
 
 public class GeneralInteractable : MonoBehaviour
 {
-    public bool toggle;
+    public bool interactedWith;
     public GameObject item;
+    public Player player;
 
     public void interact()
     {
-        toggle = !toggle;
-        if(toggle == false)
+        interactedWith = !interactedWith;
+        if(interactedWith == false)
         {
             item.SetActive(true);
+            player.canMove = false;
         }
-        if (toggle == true)
+        if (interactedWith == true)
         {
             item.SetActive(false);
+            player.canMove = true;
         }
     }
 }
