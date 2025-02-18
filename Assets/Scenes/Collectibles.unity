@@ -415,10 +415,15 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 687563684baca3e46b43c4e305384128,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 692d71fa201694b4a9b08ef2ab229025, type: 2}
     - target: {fileID: 919132149155446097, guid: 687563684baca3e46b43c4e305384128,
         type: 3}
       propertyPath: m_Name
-      value: PAPER COLLECTIBLE
+      value: Note
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1647,18 +1652,40 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8513424388201257645, guid: be9fd0722452f3845b9ccbfc673c944a,
+        type: 3}
+      propertyPath: m_Name
+      value: Note
+      objectReference: {fileID: 0}
+    - target: {fileID: -6067185528594298527, guid: be9fd0722452f3845b9ccbfc673c944a,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 692d71fa201694b4a9b08ef2ab229025, type: 2}
     - target: {fileID: 919132149155446097, guid: be9fd0722452f3845b9ccbfc673c944a,
         type: 3}
       propertyPath: m_Name
-      value: CD CASE
+      value: CD Case
       objectReference: {fileID: 0}
     - target: {fileID: 4245125855718461755, guid: be9fd0722452f3845b9ccbfc673c944a,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 2222aac64e63351409f8a73b97585aa0, type: 2}
+    - target: {fileID: 6464581529823533666, guid: be9fd0722452f3845b9ccbfc673c944a,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.094
+      objectReference: {fileID: 0}
+    - target: {fileID: 7575586566841174750, guid: be9fd0722452f3845b9ccbfc673c944a,
+        type: 3}
+      propertyPath: m_Name
+      value: Case
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 9002601246449078586, guid: be9fd0722452f3845b9ccbfc673c944a, type: 3}
+    - {fileID: 3321461024252781438, guid: be9fd0722452f3845b9ccbfc673c944a, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: be9fd0722452f3845b9ccbfc673c944a,
