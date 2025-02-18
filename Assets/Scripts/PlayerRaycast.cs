@@ -6,8 +6,7 @@ public class PlayerRaycast : MonoBehaviour
 {
     [SerializeField] private PlayerInput playerInput;
     
-    public GameObject openText;
-    public GameObject closeText;
+    public GameObject interactText;
     public float interactionDistance;
     public LayerMask layers;
     
@@ -26,20 +25,25 @@ public class PlayerRaycast : MonoBehaviour
             // TryGetComponent allows you to cache the component (if it's valid) in one statement, the same as the Raycast above
             if (hit.collider.gameObject.TryGetComponent(out Door door))
             {
-                openText.SetActive(true);
+                interactText.SetActive(true);
                 if (_interactAction.WasPressedThisFrame())
                 {
                     door.openClose();
                 }
             }
             else
+            if (hit.collider.gameObject.TryGetComponent(out GeneralInteractable generalInteractable))
             {
-                openText.SetActive(false);
+                interactText.SetActive(true);
+                if (_interactAction.WasPressedThisFrame())
+                {
+                    generalInteractable.interact();
+                }
             }
         }
         else
         {
-            openText.SetActive(false);
+            interactText.SetActive(false);
         }
     }
 }
