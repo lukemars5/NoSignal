@@ -1,24 +1,22 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
-public class Door : MonoBehaviour
-{   
-  public bool toggle;
-  public Animator animator;
- 
-  public void openClose()
-  {
-      toggle = !toggle;
-      if(toggle == false)
-      {
-          animator.ResetTrigger("Open");
-          animator.SetTrigger("Close");
-      }
-      if (toggle == true)
-      {
-            animator.ResetTrigger("Close");
-            animator.SetTrigger("Open");
-      }
-  }
+public class Door : MonoBehaviour, IInteractable
+{
+	private bool _toggle;
+	[SerializeField] private Animator animator;
+
+	public void Interact(GameObject caller)
+	{
+		_toggle = !_toggle;
+		if (_toggle == false)
+		{
+			animator.ResetTrigger("Open");
+			animator.SetTrigger("Close");
+		}
+		else
+		{
+			animator.ResetTrigger("Close");
+			animator.SetTrigger("Open");
+		}
+	}
 }

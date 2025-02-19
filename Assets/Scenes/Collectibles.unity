@@ -1704,7 +1704,6 @@ GameObject:
   - component: {fileID: 1927841102}
   - component: {fileID: 1927841101}
   - component: {fileID: 1927841100}
-  - component: {fileID: 1927841099}
   - component: {fileID: 1927841103}
   m_Layer: 0
   m_Name: Door
@@ -1728,27 +1727,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1931876702}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!95 &1927841099
-Animator:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1927841097}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 724b7ebd34b548b4ebf49bdb5fbe5a78, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!65 &1927841100
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1832,7 +1810,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8cf1cb83303e20c47a2c77a21765b027, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  toggle: 0
   animator: {fileID: 1576314282}
 --- !u!1 &1931876701
 GameObject:
