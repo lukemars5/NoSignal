@@ -1,15 +1,20 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
 public class PlayerRaycast : MonoBehaviour
 {
+    private const int MAX_AREA = 2500000;   // Pixel area
+    
     [SerializeField] private PlayerInput playerInput;
+    [SerializeField] private GameObject player;
+    [SerializeField] private RawImage imageHolder;
     
     public GameObject interactText;
     public float interactionDistance;
     public LayerMask layers;
     
+    private bool IsReading => imageHolder.gameObject.activeSelf;
     private InputAction _interactAction;
 
     private void Awake()
@@ -17,33 +22,50 @@ public class PlayerRaycast : MonoBehaviour
         _interactAction = playerInput.actions["Interact"];
     }
 
-    void Update()
+    private void Update()
     {
+        if (IsReading && _interactAction.WasPressedThisFrame())
+        {
+            imageHolder.gameObject.SetActive(false);
+            return;
+        }
+        
+        interactText.SetActive(false);
+        
         if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, interactionDistance, layers))
         {
-            // Prefer caching the component instead of calling GetComponent every frame as it's an expensive operation
-            // TryGetComponent allows you to cache the component (if it's valid) in one statement, the same as the Raycast above
-            if (hit.collider.gameObject.TryGetComponent(out Door door))
+            if (hit.collider.gameObject.TryGetComponent(out IInteractable interactable))
             {
                 interactText.SetActive(true);
+                
                 if (_interactAction.WasPressedThisFrame())
                 {
-                    door.openClose();
+                    interactable.Interact(player);
+
+                    if (interactable is WorldItem worldItem && worldItem.Item is ReadableItem readableItem)
+                    {
+                        imageHolder.gameObject.SetActive(true);
+                        imageHolder.texture = readableItem.Image;
+
+                        Vector2 newSize = imageHolder.rectTransform.sizeDelta;
+                        
+                        if (readableItem.Image.width * readableItem.Image.height > MAX_AREA)
+                        {
+                            float divisor = (float)readableItem.Image.width * readableItem.Image.height / MAX_AREA;
+                            
+                            newSize.x = readableItem.Image.width / divisor;
+                            newSize.y = readableItem.Image.height / divisor;
+                        }
+                        else
+                        {
+                            newSize.x = readableItem.Image.width;
+                            newSize.y = readableItem.Image.height;
+                        }
+                        
+                        imageHolder.rectTransform.sizeDelta = newSize;
+                    }
                 }
             }
-            else
-            if (hit.collider.gameObject.TryGetComponent(out GeneralInteractable generalInteractable))
-            {
-                interactText.SetActive(true);
-                if (_interactAction.WasPressedThisFrame())
-                {
-                    generalInteractable.interact();
-                }
-            }
-        }
-        else
-        {
-            interactText.SetActive(false);
         }
     }
 }
