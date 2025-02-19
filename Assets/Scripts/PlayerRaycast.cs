@@ -7,7 +7,7 @@ public class PlayerRaycast : MonoBehaviour
     private const int MAX_AREA = 2500000;   // Pixel area
     
     [SerializeField] private PlayerInput playerInput;
-    [SerializeField] private GameObject player;
+    [SerializeField] private GameObject playerObject;
     [SerializeField] private RawImage imageHolder;
     
     public GameObject interactText;
@@ -15,10 +15,12 @@ public class PlayerRaycast : MonoBehaviour
     public LayerMask layers;
     
     private bool IsReading => imageHolder.gameObject.activeSelf;
+    private Player _player;
     private InputAction _interactAction;
 
     private void Awake()
     {
+        _player = playerObject.GetComponent<Player>();
         _interactAction = playerInput.actions["Interact"];
     }
 
@@ -27,6 +29,7 @@ public class PlayerRaycast : MonoBehaviour
         if (IsReading && _interactAction.WasPressedThisFrame())
         {
             imageHolder.gameObject.SetActive(false);
+            _player.canMove = true;
             return;
         }
         
@@ -40,7 +43,7 @@ public class PlayerRaycast : MonoBehaviour
                 
                 if (_interactAction.WasPressedThisFrame())
                 {
-                    interactable.Interact(player);
+                    interactable.Interact(playerObject);
 
                     if (interactable is WorldItem worldItem && worldItem.Item is ReadableItem readableItem)
                     {
@@ -63,6 +66,7 @@ public class PlayerRaycast : MonoBehaviour
                         }
                         
                         imageHolder.rectTransform.sizeDelta = newSize;
+                        _player.canMove = false;
                     }
                 }
             }

@@ -572,7 +572,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerInput: {fileID: 220680934}
-  player: {fileID: 220680930}
+  playerObject: {fileID: 220680930}
   imageHolder: {fileID: 2015954568}
   interactText: {fileID: 2110178410}
   interactionDistance: 3
