@@ -6,6 +6,8 @@ public class PlayerRaycast : MonoBehaviour
 {
     private const int MAX_AREA = 2500000;   // Pixel area
     
+    public bool IsReading => imageHolder.gameObject.activeSelf;
+    
     [SerializeField] private PlayerInput playerInput;
     [SerializeField] private GameObject playerObject;
     [SerializeField] private RawImage imageHolder;
@@ -13,8 +15,7 @@ public class PlayerRaycast : MonoBehaviour
     public GameObject interactText;
     public float interactionDistance;
     public LayerMask layers;
-    
-    private bool IsReading => imageHolder.gameObject.activeSelf;
+
     private Player _player;
     private InputAction _interactAction;
 

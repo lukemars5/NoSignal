@@ -283,6 +283,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   items: []
+  playerRaycast: {fileID: 883206227}
   inventoryUI: {fileID: 1336863151}
 --- !u!1 &542983858
 GameObject:

@@ -7,6 +7,7 @@ public class Inventory : MonoBehaviour
 	[SerializeField] private List<Item> items = new();
 	
 	[Header("References")]
+	[SerializeField] private PlayerRaycast playerRaycast;
 	[SerializeField] private GameObject inventoryUI;
 
 	private bool _isOpen;
@@ -23,7 +24,7 @@ public class Inventory : MonoBehaviour
 
 	private void Update()
 	{
-		if (_inventoryAction.WasPressedThisFrame())	// TODO: Add a check to make sure the player is not reading
+		if (_inventoryAction.WasPressedThisFrame() && !playerRaycast.IsReading)
 		{
 			if (_isOpen)
 			{
