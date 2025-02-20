@@ -4,7 +4,10 @@ using UnityEngine.InputSystem;
 
 public class Inventory : MonoBehaviour
 {
-	[SerializeField] private List<Item> items = new();
+	public delegate void OnInventoryUpdated();
+	public OnInventoryUpdated OnInventoryUpdatedCallback;
+	
+	[field: SerializeField] public List<Item> Items { get; private set; } = new();
 	
 	[Header("References")]
 	[SerializeField] private PlayerRaycast playerRaycast;
@@ -55,20 +58,22 @@ public class Inventory : MonoBehaviour
 		_isOpen = true;
 	}
 
-	public bool AddItem(Item item)
+	public void AddItem(Item item)
 	{
-		items.Add(item);
-
-		return true;
+		Items.Add(item);
+		
+		OnInventoryUpdatedCallback?.Invoke();
 	}
 
 	public bool FindItem(Item item)
 	{
-		return items.Contains(item);
+		return Items.Contains(item);
 	}
 
-	public bool RemoveItem(Item item)
+	public void RemoveItem(Item item)
 	{
-		return items.Remove(item);
+		Items.Remove(item);
+		
+		OnInventoryUpdatedCallback?.Invoke();
 	}
 }
