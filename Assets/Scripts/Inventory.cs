@@ -65,11 +65,6 @@ public class Inventory : MonoBehaviour
 		OnInventoryUpdatedCallback?.Invoke();
 	}
 
-	public bool FindItem(Item item)
-	{
-		return Items.Contains(item);
-	}
-
 	public void RemoveItem(Item item)
 	{
 		Items.Remove(item);

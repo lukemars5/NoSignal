@@ -17,8 +17,6 @@ public class InventoryUI : MonoBehaviour
 
     private void UpdateUI()
     {
-        Debug.Log("Inventory updated");
-
         for (int i = 0; i < _slots.Length; i++)
         {
             if (i < inventory.Items.Count)
