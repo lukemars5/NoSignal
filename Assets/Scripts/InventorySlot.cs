@@ -7,6 +7,7 @@ public class InventorySlot : MonoBehaviour
     [SerializeField] private Image icon;
     
     private Item _item;
+    private InventoryUI _inventoryUI;
 
     private void Start()
     {
@@ -27,5 +28,18 @@ public class InventorySlot : MonoBehaviour
         
         icon.sprite = null;
         icon.enabled = false;
+    }
+    
+    public void UseItem()
+    {
+        if (_item != null && _item is ReadableItem item)
+        {
+            _inventoryUI.ReadItem(item);
+        }
+    }
+    
+    public void SetInventoryUIReference(InventoryUI inventoryUI)
+    {
+        _inventoryUI = inventoryUI;
     }
 }

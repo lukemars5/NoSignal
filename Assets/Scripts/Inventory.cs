@@ -7,6 +7,7 @@ public class Inventory : MonoBehaviour
 	public delegate void OnInventoryUpdated();
 	public OnInventoryUpdated OnInventoryUpdatedCallback;
 	
+	[field: SerializeField] public int Capacity { get; private set; } = 12;
 	[field: SerializeField] public List<Item> Items { get; private set; } = new();
 	
 	[Header("References")]
