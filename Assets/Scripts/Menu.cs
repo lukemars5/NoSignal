@@ -17,7 +17,7 @@ public class Menu : MonoBehaviour
         gameSceneName = gameScene.name;
     }
 
-    public void startGame()
+    public void switchScene()
     {
         SceneManager.LoadScene(gameSceneName);
     }
