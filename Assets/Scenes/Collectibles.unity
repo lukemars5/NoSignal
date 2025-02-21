@@ -285,7 +285,8 @@ MonoBehaviour:
   <Capacity>k__BackingField: 12
   <Items>k__BackingField: []
   playerRaycast: {fileID: 883206227}
-  inventoryUI: {fileID: 1336863151}
+  inventoryContainer: {fileID: 1336863151}
+  noteImageHolder: {fileID: 2015954568}
 --- !u!1 &542983858
 GameObject:
   m_ObjectHideFlags: 0
@@ -1691,11 +1692,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 414e0a78333adb546aa96c9b38289eab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  inventory: {fileID: 220680935}
+  <Inventory>k__BackingField: {fileID: 0}
   contentContainer: {fileID: 1336863152}
   slotPrefab: {fileID: 9208836121712844925, guid: fc2313820f3ef7d4c9a0f8ff8a782cf3,
     type: 3}
-  noteImageHolder: {fileID: 2015954568}
 --- !u!1 &1909609392
 GameObject:
   m_ObjectHideFlags: 0

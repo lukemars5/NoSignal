@@ -34,7 +34,7 @@ public class InventorySlot : MonoBehaviour
     {
         if (_item != null && _item is ReadableItem item)
         {
-            _inventoryUI.ReadItem(item);
+            _inventoryUI.Inventory.ReadItem(item);
         }
     }
     
