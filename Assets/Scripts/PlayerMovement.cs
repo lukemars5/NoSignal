@@ -4,55 +4,68 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMovement : MonoBehaviour
 {
-    public PlayerInput PlayerInput { get; private set; }
-    
-    public float walkSpeed = 6f;
-    public float defaultHeight = 1f;
-    public float crouchHeight = 0.5f;
-    public float crouchSpeed = 3f;
-    public float gravity = 10f;
+	public PlayerInput PlayerInput { get; private set; }
 
-    private Vector3 moveDirection = Vector3.zero;
-    private float rotationX = 0;
-    private CharacterController characterController;
-    private InputAction _moveAction;
-    private InputAction _crouchAction;
+	[SerializeField] private float acceleration;
 
-    public bool canMove = true;
+	public float walkSpeed = 6f;
+	public float defaultHeight = 1f;
+	public float crouchHeight = 0.5f;
+	public float crouchSpeed = 3f;
+	public float gravity = 10f;
 
-    private void Awake()
-    {
-        characterController = GetComponent<CharacterController>();
-        PlayerInput = GetComponent<PlayerInput>();
-        _moveAction = PlayerInput.actions["Move"];
-        _crouchAction = PlayerInput.actions["Crouch"];
-    }
+	private float _currentSpeed;
+	private Vector3 _velocity;
+	private CharacterController characterController;
+	private InputAction _moveAction;
+	private InputAction _crouchAction;
 
-    private void Start()
-    {
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
-    }
+	public bool canMove = true;
 
-    private void Update()
-    {
-        if (canMove)
-        {
-            Vector2 moveInput = _moveAction.ReadValue<Vector2>();
-            moveDirection = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * walkSpeed;
+	private void Awake()
+	{
+		characterController = GetComponent<CharacterController>();
+		PlayerInput = GetComponent<PlayerInput>();
+		_moveAction = PlayerInput.actions["Move"];
+		_crouchAction = PlayerInput.actions["Crouch"];
+	}
 
-            if (_crouchAction.IsPressed())
-            {
-                characterController.height = crouchHeight;
-                walkSpeed = crouchSpeed;
-            }
-            else
-            {
-                characterController.height = defaultHeight;
-                walkSpeed = 6f;
-            }
+	private void Start()
+	{
+		Cursor.lockState = CursorLockMode.Locked;
+		Cursor.visible = false;
 
-            characterController.Move(moveDirection * Time.deltaTime);
-        }
-    }
+		_currentSpeed = walkSpeed;
+	}
+
+	private void Update()
+	{
+		if (canMove)
+		{
+			if (_crouchAction.IsPressed())
+			{
+				characterController.height = crouchHeight;
+				_currentSpeed = crouchSpeed;
+			}
+			else
+			{
+				characterController.height = defaultHeight;
+				_currentSpeed = walkSpeed;
+			}
+
+			Vector2 moveInput = _moveAction.ReadValue<Vector2>();
+			Vector3 moveVelocity = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * walkSpeed;
+
+			float accelerationFactor = acceleration * Time.deltaTime;
+			_velocity.x = Mathf.Lerp(_velocity.x, moveVelocity.x, accelerationFactor);
+			_velocity.z = Mathf.Lerp(_velocity.z, moveVelocity.z, accelerationFactor);
+
+			if (moveVelocity.magnitude / _currentSpeed < 0.1f && _velocity.magnitude < 0.1f)
+			{
+				_velocity = Vector3.zero;
+			}
+
+			characterController.Move(_velocity * Time.deltaTime);
+		}
+	}
 }
