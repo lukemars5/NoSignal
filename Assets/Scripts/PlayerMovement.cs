@@ -7,14 +7,14 @@ public class PlayerMovement : MonoBehaviour
 	public PlayerInput PlayerInput { get; private set; }
 
 	[SerializeField] private float acceleration;
-
-	public float walkSpeed = 6f;
-	public float defaultHeight = 1f;
-	public float crouchHeight = 0.5f;
-	public float crouchSpeed = 3f;
+	[SerializeField] private float crouchHeight;
+	[SerializeField] private float walkSpeed = 4.0f;
+	[SerializeField] private float crouchSpeed = 2.0f;
+	
 	public float gravity = 10f;
 
 	private float _currentSpeed;
+	private float _defaultHeight;
 	private Vector3 _velocity;
 	private CharacterController characterController;
 	private InputAction _moveAction;
@@ -36,6 +36,7 @@ public class PlayerMovement : MonoBehaviour
 		Cursor.visible = false;
 
 		_currentSpeed = walkSpeed;
+		_defaultHeight = characterController.height;
 	}
 
 	private void Update()
@@ -49,12 +50,12 @@ public class PlayerMovement : MonoBehaviour
 			}
 			else
 			{
-				characterController.height = defaultHeight;
+				characterController.height = _defaultHeight;
 				_currentSpeed = walkSpeed;
 			}
 
 			Vector2 moveInput = _moveAction.ReadValue<Vector2>();
-			Vector3 moveVelocity = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * walkSpeed;
+			Vector3 moveVelocity = (transform.right * moveInput.x + transform.forward * moveInput.y).normalized * _currentSpeed;
 
 			float accelerationFactor = acceleration * Time.deltaTime;
 			_velocity.x = Mathf.Lerp(_velocity.x, moveVelocity.x, accelerationFactor);

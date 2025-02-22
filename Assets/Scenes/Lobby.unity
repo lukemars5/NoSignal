@@ -13326,11 +13326,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   acceleration: 20
-  walkSpeed: 0.5
-  defaultHeight: 1.5
   crouchHeight: 1
-  crouchSpeed: 3
-  gravity: 15
+  walkSpeed: 4
+  crouchSpeed: 2
   canMove: 1
 --- !u!143 &298586074
 CharacterController:
