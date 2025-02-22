@@ -13289,6 +13289,7 @@ GameObject:
   - component: {fileID: 298586074}
   - component: {fileID: 298586073}
   - component: {fileID: 298586077}
+  - component: {fileID: 298586078}
   m_Layer: 2
   m_Name: Player
   m_TagString: Untagged
@@ -13408,6 +13409,19 @@ MonoBehaviour:
   playerRaycast: {fileID: 199056783}
   inventoryContainer: {fileID: 576016608}
   itemPopup: {fileID: 210336908}
+--- !u!114 &298586078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 298586072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7edf118c6d3cc5a4a9938d8174b60fdf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  flashlight: {fileID: 1859710374}
 --- !u!1001 &298953230
 PrefabInstance:
   m_ObjectHideFlags: 0
