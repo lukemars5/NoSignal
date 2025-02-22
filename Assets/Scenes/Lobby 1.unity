@@ -2460,8 +2460,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &51236550 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -5524,8 +5524,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &124012750 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -28769,8 +28769,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &644704135 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -39894,8 +39894,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &859529360 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -45952,8 +45952,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &980698874 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -47352,8 +47352,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &1008938205 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -58699,8 +58699,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &1268303432 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
@@ -67141,8 +67141,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.03, y: 0.19, z: -0.12}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.03, y: 0.1, z: 0.12}
+  m_Center: {x: 0, y: 0.035, z: 0}
 --- !u!4 &1459484584 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2f978e7fc1d00964faa280d9128fd5a0,
