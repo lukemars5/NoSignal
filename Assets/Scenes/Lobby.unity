@@ -13362,7 +13362,7 @@ MonoBehaviour:
   playerCamera: {fileID: 199056782}
   walkSpeed: 0.5
   lookSpeed: 0.1
-  lookXLimit: 45
+  lookXLimit: 90
   defaultHeight: 1.5
   crouchHeight: 1
   crouchSpeed: 3
