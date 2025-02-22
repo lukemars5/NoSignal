@@ -18,14 +18,14 @@ public class Inventory : MonoBehaviour
 
 	private bool _isInventoryOpen;
 	private bool _isReading;
-	private Player _player;
+	private PlayerMovement _player;
 	private PlayerInput _playerInput;
 	private InputAction _inventoryAction;
 	private InputAction _interactAction;
 	
 	private void Awake()
 	{
-		_player = GetComponent<Player>();
+		_player = GetComponent<PlayerMovement>();
 		_playerInput = GetComponent<PlayerInput>();
 		_inventoryAction = _playerInput.actions["Inventory"];
 		_interactAction = _playerInput.actions["Interact"];

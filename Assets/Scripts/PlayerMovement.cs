@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(CharacterController))]
-public class Player : MonoBehaviour
+public class PlayerMovement : MonoBehaviour
 {
     public PlayerInput PlayerInput { get; private set; }
     

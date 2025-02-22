@@ -7,7 +7,7 @@ public class CameraLook : MonoBehaviour
     [SerializeField] private float lookXLimit = 90.0f;
     
     [Header("References")]
-    [SerializeField] private Player player;
+    [SerializeField] private PlayerMovement player;
 
     private float _rotationX;
     private InputAction _lookAction;
