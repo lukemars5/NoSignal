@@ -8504,6 +8504,7 @@ GameObject:
   - component: {fileID: 199056785}
   - component: {fileID: 199056784}
   - component: {fileID: 199056783}
+  - component: {fileID: 199056787}
   m_Layer: 2
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -8649,6 +8650,21 @@ Transform:
   - {fileID: 1859710375}
   m_Father: {fileID: 298586076}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &199056787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 199056781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f862d46e1d955848b7c452fa71f76e4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  lookSpeed: 0.1
+  lookXLimit: 90
+  player: {fileID: 298586073}
 --- !u!1001 &199943939
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13309,10 +13325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3242650b01436fa4bae6a02948bc99fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerCamera: {fileID: 199056782}
   walkSpeed: 0.5
-  lookSpeed: 0.1
-  lookXLimit: 90
   defaultHeight: 1.5
   crouchHeight: 1
   crouchSpeed: 3
