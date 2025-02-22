@@ -9,19 +9,19 @@ public class PlayerMovement : MonoBehaviour
 
 	[SerializeField] private float acceleration;
 	[SerializeField] private float crouchHeight;
-	[SerializeField] private float walkSpeed = 4.0f;
-	[SerializeField] private float crouchSpeed = 2.0f;
+	[SerializeField] private float walkSpeed = 2.0f;
+	[SerializeField] private float crouchSpeed = 1.0f;
 
 	private float _currentSpeed;
 	private float _defaultHeight;
 	private Vector3 _velocity;
-	private CharacterController characterController;
+	private CharacterController _characterController;
 	private InputAction _moveAction;
 	private InputAction _crouchAction;
 
 	private void Awake()
 	{
-		characterController = GetComponent<CharacterController>();
+		_characterController = GetComponent<CharacterController>();
 		PlayerInput = GetComponent<PlayerInput>();
 		_moveAction = PlayerInput.actions["Move"];
 		_crouchAction = PlayerInput.actions["Crouch"];
@@ -33,7 +33,7 @@ public class PlayerMovement : MonoBehaviour
 		Cursor.visible = false;
 
 		_currentSpeed = walkSpeed;
-		_defaultHeight = characterController.height;
+		_defaultHeight = _characterController.height;
 	}
 
 	private void Update()
@@ -42,12 +42,12 @@ public class PlayerMovement : MonoBehaviour
 		{
 			if (_crouchAction.IsPressed())
 			{
-				characterController.height = crouchHeight;
+				_characterController.height = crouchHeight;
 				_currentSpeed = crouchSpeed;
 			}
 			else
 			{
-				characterController.height = _defaultHeight;
+				_characterController.height = _defaultHeight;
 				_currentSpeed = walkSpeed;
 			}
 
@@ -63,20 +63,20 @@ public class PlayerMovement : MonoBehaviour
 				_velocity = Vector3.zero;
 			}
 
-			characterController.Move(_velocity * Time.deltaTime);
+			_characterController.Move(_velocity * Time.deltaTime);
 		}
 		
 		HandleGravity();
 	}
-	
+
 	private void HandleGravity()
 	{
-		if (characterController.isGrounded && _velocity.y < 0)
+		if (_characterController.isGrounded && _velocity.y < 0)
 		{
 			_velocity.y = -2.0f;
 		}
         
 		_velocity.y += Physics.gravity.y * Time.deltaTime;
-		characterController.Move(_velocity * Time.deltaTime);
+		_characterController.Move(_velocity * Time.deltaTime);
 	}
 }

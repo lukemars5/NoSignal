@@ -12752,8 +12752,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   acceleration: 20
   crouchHeight: 1
-  walkSpeed: 4
-  crouchSpeed: 2
+  walkSpeed: 2
+  crouchSpeed: 1
 --- !u!143 &298586074
 CharacterController:
   m_ObjectHideFlags: 0
