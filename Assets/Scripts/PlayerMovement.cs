@@ -11,8 +11,6 @@ public class PlayerMovement : MonoBehaviour
 	[SerializeField] private float crouchHeight;
 	[SerializeField] private float walkSpeed = 4.0f;
 	[SerializeField] private float crouchSpeed = 2.0f;
-	
-	public float gravity = 10f;
 
 	private float _currentSpeed;
 	private float _defaultHeight;
@@ -67,5 +65,18 @@ public class PlayerMovement : MonoBehaviour
 
 			characterController.Move(_velocity * Time.deltaTime);
 		}
+		
+		HandleGravity();
+	}
+	
+	private void HandleGravity()
+	{
+		if (characterController.isGrounded && _velocity.y < 0)
+		{
+			_velocity.y = -2.0f;
+		}
+        
+		_velocity.y += Physics.gravity.y * Time.deltaTime;
+		characterController.Move(_velocity * Time.deltaTime);
 	}
 }
