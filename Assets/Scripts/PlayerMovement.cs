@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMovement : MonoBehaviour
 {
+	public bool CanMove { get; set; } = true;
 	public PlayerInput PlayerInput { get; private set; }
 
 	[SerializeField] private float acceleration;
@@ -19,8 +20,6 @@ public class PlayerMovement : MonoBehaviour
 	private CharacterController characterController;
 	private InputAction _moveAction;
 	private InputAction _crouchAction;
-
-	public bool canMove = true;
 
 	private void Awake()
 	{
@@ -41,7 +40,7 @@ public class PlayerMovement : MonoBehaviour
 
 	private void Update()
 	{
-		if (canMove)
+		if (CanMove)
 		{
 			if (_crouchAction.IsPressed())
 			{

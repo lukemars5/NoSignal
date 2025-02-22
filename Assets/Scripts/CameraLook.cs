@@ -19,7 +19,7 @@ public class CameraLook : MonoBehaviour
 
     private void Update()
     {
-        if (player.canMove)
+        if (player.CanMove)
         {
             _rotationX += -_lookAction.ReadValue<Vector2>().y * lookSpeed;
             _rotationX = Mathf.Clamp(_rotationX, -lookXLimit, lookXLimit);
