@@ -29344,7 +29344,7 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 8e0d346c5340baa4da89cbd07b279023,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.365
+      value: 2.968
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 8e0d346c5340baa4da89cbd07b279023,
         type: 3}
@@ -48351,6 +48351,36 @@ PrefabInstance:
         type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936155701029693065, guid: 03a957eac031a7146912f03700128439,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936155701029693065, guid: 03a957eac031a7146912f03700128439,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8936155701029693065, guid: 03a957eac031a7146912f03700128439,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156991814200257344, guid: 03a957eac031a7146912f03700128439,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156991814200257344, guid: 03a957eac031a7146912f03700128439,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9156991814200257344, guid: 03a957eac031a7146912f03700128439,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
