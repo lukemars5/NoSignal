@@ -34945,7 +34945,7 @@ PrefabInstance:
     - target: {fileID: 1719676110208746501, guid: b79498f26bf41814cbc08d8cdc975e12,
         type: 3}
       propertyPath: m_Name
-      value: Fuse (1)
+      value: Fuse (2)
       objectReference: {fileID: 0}
     - target: {fileID: 2059927213620829887, guid: b79498f26bf41814cbc08d8cdc975e12,
         type: 3}
@@ -57458,7 +57458,7 @@ PrefabInstance:
     - target: {fileID: 1719676110208746501, guid: b79498f26bf41814cbc08d8cdc975e12,
         type: 3}
       propertyPath: m_Name
-      value: Fuse
+      value: Fuse (1)
       objectReference: {fileID: 0}
     - target: {fileID: 2059927213620829887, guid: b79498f26bf41814cbc08d8cdc975e12,
         type: 3}
@@ -82690,7 +82690,7 @@ PrefabInstance:
     - target: {fileID: 1719676110208746501, guid: b79498f26bf41814cbc08d8cdc975e12,
         type: 3}
       propertyPath: m_Name
-      value: FuseCollectible
+      value: Fuse
       objectReference: {fileID: 0}
     - target: {fileID: 2059927213620829887, guid: b79498f26bf41814cbc08d8cdc975e12,
         type: 3}
