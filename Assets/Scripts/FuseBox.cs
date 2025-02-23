@@ -21,7 +21,7 @@ public class FuseBox : MonoBehaviour, IInteractable
             fuses[_inactiveFuseIndex].SetActive(true);
             inventory.RemoveItem(fuse);
             
-            // send signal to game manager that one fusebox has been activated
+            PuzzleManager.Instance.ActivateFuseBox();
         }
     }
 }
