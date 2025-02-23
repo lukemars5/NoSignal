@@ -1,6 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -10,10 +7,18 @@ public class Menu : MonoBehaviour
     public GameObject settingsMenu;
     public GameObject audioMenu;
     public GameObject windowMenu;
+    public string sceneToSwitchTo;
+    public GameObject pauseMenu;
+    public PauseGame pauseGame;
+
+    public void returnToGame()
+    {
+        pauseGame.isPaused = false;
+    }
 
     public void switchScene()
     {
-        SceneManager.LoadScene("Lobby");
+        SceneManager.LoadScene(sceneToSwitchTo);
     }
 
     public void SwitchToMain()

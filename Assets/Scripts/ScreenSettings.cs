@@ -1,9 +1,7 @@
-using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.Rendering;
 
 public class ScreenSettings : MonoBehaviour
 {
@@ -15,10 +13,14 @@ public class ScreenSettings : MonoBehaviour
     float currentRefreshRate;
     int currentResolutionIndex = 0;
 
-    public bool isFullscreen = true;
+    private static bool isFullscreen;
+
+    public Toggle fullscreenToggle;
 
     private void Start()
     {
+        fullscreenToggle.isOn = isFullscreen;
+
         resolutions = Screen.resolutions;
         filteredResolutions = new List<Resolution>();
 
@@ -40,7 +42,7 @@ public class ScreenSettings : MonoBehaviour
         {
             string resolutionOption = filteredResolutions[i].width + "x" + filteredResolutions[i].height; ;
             options.Add(resolutionOption);
-            if (filteredResolutions[i].width == Screen.currentResolution.width && filteredResolutions[i].height == Screen.currentResolution.height/* && (float)filteredResolutions[i].refreshRateRatio.value == currentRefreshRate*/)
+            if (filteredResolutions[i].width == Screen.currentResolution.width && filteredResolutions[i].height == Screen.currentResolution.height)
             {
                 currentResolutionIndex = i;
             }
