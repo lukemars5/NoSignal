@@ -42,6 +42,9 @@
                     "initialStateCheck": false
                 },
                 {
+                    "name": "Pause",
+                    "type": "Button",
+                    "id": "3548bd34-2fdb-4540-b279-59259c0ab903",
                     "name": "Inventory",
                     "type": "Button",
                     "id": "2be1b3d2-4516-43d1-991f-1719b01ac1a2",
@@ -248,6 +251,12 @@
                 },
                 {
                     "name": "",
+                    "id": "8e158c13-8220-4e7e-b824-23a08cd736d9",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "Pause",
                     "id": "a9ed1408-7468-4157-9114-838d59ec8096",
                     "path": "<Keyboard>/tab",
                     "interactions": "",
@@ -259,6 +268,12 @@
                 },
                 {
                     "name": "",
+                    "id": "9a672332-35e0-4569-9845-7e9a492a852e",
+                    "path": "<Gamepad>/start",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "Pause",
                     "id": "f7c39fcc-bbf6-413a-82ec-e0ae997ac0e9",
                     "path": "<Gamepad>/buttonNorth",
                     "interactions": "",
