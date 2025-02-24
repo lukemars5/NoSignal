@@ -6,7 +6,7 @@ public class PauseGame : MonoBehaviour
     private PlayerInput _playerInput;
     private InputAction _pauseAction;
 
-    public Player player;
+    // public Player player;
     public bool isPaused = false;
     public GameObject pauseMenu;
 
@@ -26,7 +26,7 @@ public class PauseGame : MonoBehaviour
 
         if (isPaused == true)
         {
-            player.canMove = false;
+            //player.canMove = false;
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
         }
@@ -34,7 +34,7 @@ public class PauseGame : MonoBehaviour
         if (isPaused == false)
         {
             pauseMenu.SetActive(false);
-            player.canMove = true;
+            //player.canMove = true;
             Cursor.lockState = CursorLockMode.Locked;
             Cursor.visible = false;
         }
