@@ -12811,7 +12811,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1adc7b6bfa58fae4eb65443074380ed5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isPaused: 0
   pauseMenu: {fileID: 73323242}
 --- !u!1001 &298953230
 PrefabInstance:
@@ -72013,6 +72012,11 @@ PrefabInstance:
     - target: {fileID: 7831171614666551338, guid: 65bebc05f312a084584f419ac35eefcb,
         type: 3}
       propertyPath: pauseGame
+      value: 
+      objectReference: {fileID: 298586079}
+    - target: {fileID: 7831171614666551338, guid: 65bebc05f312a084584f419ac35eefcb,
+        type: 3}
+      propertyPath: PauseScript
       value: 
       objectReference: {fileID: 298586079}
     - target: {fileID: 8677901452930850306, guid: 65bebc05f312a084584f419ac35eefcb,

@@ -9,11 +9,11 @@ public class Menu : MonoBehaviour
     public GameObject windowMenu;
     public string sceneToSwitchTo;
     public GameObject pauseMenu;
-    public PauseGame pauseGame;
+    public PauseScript PauseScript;
 
     public void returnToGame()
     {
-        pauseGame.isPaused = false;
+        PauseScript.UnpauseGame();
     }
 
     public void switchScene()
