@@ -14,12 +14,21 @@ public class ScreenSettings : MonoBehaviour
     int currentResolutionIndex = 0;
 
     private static bool isFullscreen;
+    private int isFullscreenInt;
 
     public Toggle fullscreenToggle;
 
     private void Start()
     {
-        fullscreenToggle.isOn = isFullscreen;
+        //fullscreenToggle.isOn = isFullscreen;
+        if (PlayerPrefs.HasKey("fullscreenToggle"))
+        {
+            loadFullscreenToggle();
+        }
+        else
+        {
+            setFullscreenToggle();
+        }
 
         resolutions = Screen.resolutions;
         filteredResolutions = new List<Resolution>();
@@ -60,8 +69,49 @@ public class ScreenSettings : MonoBehaviour
         Screen.SetResolution(resolution.width, resolution.height, isFullscreen);
     }
 
-    public void setFullscreen(bool isFullscreen)
+    public void setFullscreen(int isFullscreenInt)
     {
+        if (isFullscreenInt == 1)
+        {
+            Screen.fullScreen = true;
+        }
+        else
+            if (isFullscreenInt == 0)
+        {
+            Screen.fullScreen = false;
+        }
+    }
+
+    public void setFullscreenToggle()
+    {
+        if (fullscreenToggle.isOn == true)
+        {
+            isFullscreenInt = 1;
+            isFullscreen = true;
+        }
+        else
+            if (fullscreenToggle.isOn == false)
+        {
+            isFullscreenInt = 0;
+            isFullscreen = false;
+        }
+        PlayerPrefs.SetInt("fullscreenToggle", isFullscreenInt);
         Screen.fullScreen = isFullscreen;
+    }
+
+    public void loadFullscreenToggle()
+    {
+        isFullscreenInt = PlayerPrefs.GetInt("fullscreenToggle");
+        if (isFullscreenInt == 1)
+        {
+            fullscreenToggle.isOn = true;
+            isFullscreen = true;
+        }
+        else
+            if (isFullscreenInt == 0)
+        {
+            fullscreenToggle.isOn= false;
+            isFullscreen = false;
+        }    
     }
 }
