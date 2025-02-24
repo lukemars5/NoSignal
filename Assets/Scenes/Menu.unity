@@ -6497,7 +6497,7 @@ MonoBehaviour:
   settingsMenu: {fileID: 619858336}
   audioMenu: {fileID: 148223426}
   windowMenu: {fileID: 1669771152}
-  sceneToSwitchTo: Collectibles
+  sceneToSwitchTo: Lobby
   pauseMenu: {fileID: 0}
   pauseGame: {fileID: 0}
 --- !u!114 &1798053613
