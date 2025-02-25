@@ -53,7 +53,16 @@ public class ScreenSettings : MonoBehaviour
             options.Add(resolutionOption);
             if (filteredResolutions[i].width == Screen.currentResolution.width && filteredResolutions[i].height == Screen.currentResolution.height)
             {
-                currentResolutionIndex = i;
+                //currentResolutionIndex = i;
+                if (PlayerPrefs.HasKey("resolutionOption"))
+                {
+                    loadResolution();
+                }
+                else
+                {
+                    currentResolutionIndex = i;
+                    PlayerPrefs.SetInt("resolutionOption", currentResolutionIndex);
+                }
             }
         }
 
@@ -67,6 +76,7 @@ public class ScreenSettings : MonoBehaviour
     {
         Resolution resolution = filteredResolutions[resolutionIndex];
         Screen.SetResolution(resolution.width, resolution.height, isFullscreen);
+        PlayerPrefs.SetInt("resolutionOption", resolutionIndex);
     }
 
     public void setFullscreen(int isFullscreenInt)
@@ -113,5 +123,10 @@ public class ScreenSettings : MonoBehaviour
             fullscreenToggle.isOn= false;
             isFullscreen = false;
         }    
+    }
+
+    public void loadResolution()
+    {
+        currentResolutionIndex = PlayerPrefs.GetInt("resolutionOption");
     }
 }

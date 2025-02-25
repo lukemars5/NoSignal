@@ -8160,7 +8160,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerInput: {fileID: 298586075}
-  playerObject: {fileID: 0}
+  playerObject: {fileID: 298586072}
   interactText: {fileID: 2094785774}
   interactionDistance: 3
   layers:
