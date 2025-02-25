@@ -124,4 +124,9 @@ public class Inventory : MonoBehaviour
 		_isReading = false;
 		_player.CanMove = false;
 	}
+	
+	public bool HasItem(Item item)
+	{
+		return Items.Contains(item);
+	}
 }

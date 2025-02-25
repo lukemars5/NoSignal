@@ -2,21 +2,32 @@ using UnityEngine;
 
 public class Door : MonoBehaviour, IInteractable
 {
-	private bool _toggle;
+	public bool CanInteract { get; private set; }
+	
 	[SerializeField] private Animator animator;
+	
+	private bool _toggle;
 
 	public void Interact(GameObject caller)
 	{
-		_toggle = !_toggle;
-		if (_toggle == false)
+		if (CanInteract)
 		{
-			animator.ResetTrigger("Open");
-			animator.SetTrigger("Close");
+			_toggle = !_toggle;
+			if (_toggle == false)
+			{
+				animator.ResetTrigger("Open");
+				animator.SetTrigger("Close");
+			}
+			else
+			{
+				animator.ResetTrigger("Close");
+				animator.SetTrigger("Open");
+			}
 		}
-		else
-		{
-			animator.ResetTrigger("Close");
-			animator.SetTrigger("Open");
-		}
+	}
+	
+	public void SetCanInteract(bool value)
+	{
+		CanInteract = value;
 	}
 }
