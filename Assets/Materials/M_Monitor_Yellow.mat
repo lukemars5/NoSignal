@@ -7,7 +7,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: M_WhiteMonitor
+  m_Name: M_Monitor_Yellow
   m_Shader: {fileID: -6465566751694194690, guid: 49a44dd58315011438160168d9414979,
     type: 3}
   m_Parent: {fileID: 0}
@@ -30,7 +30,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Base_Texture:
-        m_Texture: {fileID: 2800000, guid: 0286e6aca3ea62f4aa7f64105e36dcbd, type: 3}
+        m_Texture: {fileID: 2800000, guid: e9ecd9a3489b20e41b80391d3d2aa38b, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
