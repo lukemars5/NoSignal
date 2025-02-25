@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5776840729412413232}
   - component: {fileID: -7519591296720315263}
   m_Layer: 0
-  m_Name: Note
+  m_Name: Note 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

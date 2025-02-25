@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 78c9e4f00498b434fbffe95469282ad2, type: 3}
   m_Name: Note 1
   m_EditorClassIdentifier: 
-  ItemName: Note
+  ItemName: 1st Note
   Icon: {fileID: 21300000, guid: 0bfb238e7f7e6c144b197e0b8ea8b932, type: 3}
   WorldPrefab: {fileID: 2976256321514321277, guid: 15f5371eca930774ba6d254406a3e457,
     type: 3}
