@@ -129,4 +129,9 @@ public class Inventory : MonoBehaviour
 	{
 		return Items.Contains(item);
 	}
+	
+	public bool HasItem(Item item)
+	{
+		return Items.Contains(item);
+	}
 }
