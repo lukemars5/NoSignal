@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(CharacterController))]
 public class PlayerMovement : MonoBehaviour
 {
-	public bool CanMove { get; set; } = true;
+	public bool CanMove { get; private set; } = true;
 	public PlayerInput PlayerInput { get; private set; }
 
 	[SerializeField] private float acceleration;
@@ -78,5 +78,10 @@ public class PlayerMovement : MonoBehaviour
         
 		_velocity.y += Physics.gravity.y * Time.deltaTime;
 		_characterController.Move(_velocity * Time.deltaTime);
+	}
+	
+	public void SetCanMove(bool canMove)
+	{
+		CanMove = canMove;
 	}
 }

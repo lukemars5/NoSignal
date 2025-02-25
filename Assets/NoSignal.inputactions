@@ -42,9 +42,9 @@
                     "initialStateCheck": false
                 },
                 {
-                    "name": "Inventory",
+                    "name": "Pause",
                     "type": "Button",
-                    "id": "2be1b3d2-4516-43d1-991f-1719b01ac1a2",
+                    "id": "3548bd34-2fdb-4540-b279-59259c0ab903",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
@@ -63,6 +63,15 @@
                     "name": "Aim",
                     "type": "Button",
                     "id": "3bed5021-921a-47c6-b36c-d26e31a74dc6",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Inventory",
+                    "type": "Button",
+                    "id": "8fb654df-f7d9-49f9-abc3-fa9fe60d1efc",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
@@ -248,23 +257,23 @@
                 },
                 {
                     "name": "",
-                    "id": "a9ed1408-7468-4157-9114-838d59ec8096",
-                    "path": "<Keyboard>/tab",
+                    "id": "8e158c13-8220-4e7e-b824-23a08cd736d9",
+                    "path": "<Keyboard>/escape",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
-                    "action": "Inventory",
+                    "action": "Pause",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "f7c39fcc-bbf6-413a-82ec-e0ae997ac0e9",
-                    "path": "<Gamepad>/buttonNorth",
+                    "id": "9a672332-35e0-4569-9845-7e9a492a852e",
+                    "path": "<Gamepad>/start",
                     "interactions": "",
                     "processors": "",
                     "groups": "Gamepad",
-                    "action": "Inventory",
+                    "action": "Pause",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -309,6 +318,28 @@
                     "processors": "",
                     "groups": "Gamepad",
                     "action": "Aim",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ec9e0d43-1c1f-4167-9e7c-a911b2224ff8",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Keyboard&Mouse",
+                    "action": "Inventory",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ffa55c9f-521e-47ef-b9c5-526354ecd61d",
+                    "path": "<Gamepad>/buttonNorth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "Gamepad",
+                    "action": "Inventory",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

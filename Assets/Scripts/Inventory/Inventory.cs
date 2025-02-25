@@ -53,7 +53,7 @@ public class Inventory : MonoBehaviour
 
 	private void CloseInventory()
 	{
-		_player.CanMove = true;
+		_player.SetCanMove(true);
 		Cursor.lockState = CursorLockMode.Locked;
 		Cursor.visible = false;
 		inventoryContainer.SetActive(false);
@@ -62,7 +62,7 @@ public class Inventory : MonoBehaviour
 
 	private void OpenInventory()
 	{
-		_player.CanMove = false;
+		_player.SetCanMove(false);
 		Cursor.lockState = CursorLockMode.Confined;
 		Cursor.visible = true;
 		inventoryContainer.SetActive(true);
@@ -114,7 +114,7 @@ public class Inventory : MonoBehaviour
         
 		itemPopup.rectTransform.sizeDelta = newSize;
 		_isReading = true;
-		_player.CanMove = false;
+		_player.SetCanMove(false);
 	}
 	
 	private void CloseItemPopup()
@@ -122,7 +122,12 @@ public class Inventory : MonoBehaviour
 		itemPopup.gameObject.SetActive(false);
 		OpenInventory();
 		_isReading = false;
-		_player.CanMove = false;
+		_player.SetCanMove(false);
+	}
+	
+	public bool HasItem(Item item)
+	{
+		return Items.Contains(item);
 	}
 	
 	public bool HasItem(Item item)
