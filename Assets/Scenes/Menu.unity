@@ -417,6 +417,20 @@ AudioSource:
     type: 3}
   m_PrefabInstance: {fileID: 702175585250408973}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &158175036 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8097347869148872380, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+    type: 3}
+  m_PrefabInstance: {fileID: 1261116039}
+  m_PrefabAsset: {fileID: 0}
+--- !u!81 &158175037
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158175036}
+  m_Enabled: 1
 --- !u!1001 &194004580
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3437,7 +3451,7 @@ PrefabInstance:
     - target: {fileID: 3231917507110166798, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 13.6
+      value: 12.03
       objectReference: {fileID: 0}
     - target: {fileID: 3231917507110166798, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
@@ -3462,12 +3476,12 @@ PrefabInstance:
     - target: {fileID: 3231917507110166798, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -1053.53
+      value: -1060.39
       objectReference: {fileID: 0}
     - target: {fileID: 3231917507110166798, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -712.57
+      value: -713.52
       objectReference: {fileID: 0}
     - target: {fileID: 3231917507110166798, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
@@ -3664,6 +3678,11 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -360.2
       objectReference: {fileID: 0}
+    - target: {fileID: 7537757514264586799, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7854397526400956322, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
@@ -3713,6 +3732,10 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8097347869148872380, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 158175037}
     - targetCorrespondingSourceObject: {fileID: 6136953642888156347, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       insertIndex: -1
