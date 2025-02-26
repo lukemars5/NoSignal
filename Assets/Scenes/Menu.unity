@@ -312,11 +312,41 @@ PrefabInstance:
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 611011487}
+    - target: {fileID: 2955496402471953779, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2955496402471953779, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2955496402471953779, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3064022460049601854, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 611011487}
+    - target: {fileID: 3526027507242484436, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3526027507242484436, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3526027507242484436, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_Color.r
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3532862442738832473, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
@@ -437,6 +467,11 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 140934935}
+    - target: {fileID: 7014969973727074947, guid: 3f43d20bc37acc844847a47f36b0dcbc,
+        type: 3}
+      propertyPath: m_CullTransparentMesh
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7087664554989452519, guid: 3f43d20bc37acc844847a47f36b0dcbc,
         type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -675,6 +710,16 @@ PrefabInstance:
       propertyPath: m_Name
       value: AudioManager
       objectReference: {fileID: 0}
+    - target: {fileID: 1235252865147416307, guid: 35edbc5938aada44882a3b632050943d,
+        type: 3}
+      propertyPath: m_Pitch
+      value: 0.52
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235252865147416307, guid: 35edbc5938aada44882a3b632050943d,
+        type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 49c06d3d42fcd1b44a15ed859f4fc2df, type: 3}
     - target: {fileID: 3851612626478347484, guid: 35edbc5938aada44882a3b632050943d,
         type: 3}
       propertyPath: musicSlider
@@ -740,6 +785,11 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9105716924185723084, guid: 35edbc5938aada44882a3b632050943d,
+        type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: f82788861d833994c9117bdda06c8816, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
