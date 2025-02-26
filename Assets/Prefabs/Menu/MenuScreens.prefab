@@ -5832,9 +5832,9 @@ MonoBehaviour:
   settingsMenu: {fileID: 7537757514264586799}
   audioMenu: {fileID: 4088315772748646464}
   windowMenu: {fileID: 6917423640759761347}
-  sceneToSwitchTo: Lobby
+  sceneToSwitchTo: Game
   pauseMenu: {fileID: 0}
-  pauseGame: {fileID: 0}
+  PauseScript: {fileID: 0}
 --- !u!114 &6447283796684224797
 MonoBehaviour:
   m_ObjectHideFlags: 0

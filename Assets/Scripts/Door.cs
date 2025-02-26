@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Door : MonoBehaviour, IInteractable
 {
-	public bool CanInteract { get; private set; }
+	[field: SerializeField] public bool CanInteract { get; private set; }
 	
 	[SerializeField] private Animator animator;
 	
