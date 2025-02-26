@@ -10,6 +10,7 @@ public class PuzzleManager : MonoBehaviour
 	[SerializeField] private Door lobbyDoor;
 
 	[Header("References - Office")]
+	[SerializeField] private Door officeDoor;
 	[SerializeField] private Monitor[] firstRowMonitors;
 	[SerializeField] private Monitor[] secondRowMonitors;
 
@@ -74,6 +75,7 @@ public class PuzzleManager : MonoBehaviour
 			}
 		}
 
+		UnlockDoor(officeDoor);
 		Debug.Log("Puzzle solved!");
 	}
 }
