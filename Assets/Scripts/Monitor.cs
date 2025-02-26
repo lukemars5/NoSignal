@@ -37,7 +37,7 @@ public class Monitor : MonoBehaviour, IInteractable
 
     private void UpdateColour()
     {
-        _meshRenderer.materials[0].color = PuzzleManager.Instance.PossibleColours[CurrentColourIndex];  // Change to 1 when separate tex set is added
+        _meshRenderer.materials[1].color = PuzzleManager.Instance.PossibleColours[CurrentColourIndex];
 
         PuzzleManager.Instance.CheckMonitors();
     }
