@@ -8,7 +8,7 @@ public class Enemy : MonoBehaviour
 
 	private int _currentPositionIndex;
 	private bool _isMoving;
-	private MeshRenderer _meshRenderer;
+	private SkinnedMeshRenderer _skinnedMeshRenderer;
 	
 	public static Enemy Instance { get; private set; }
 
@@ -23,8 +23,8 @@ public class Enemy : MonoBehaviour
 			Destroy(gameObject);
 		}
 		
-		_meshRenderer = GetComponentInChildren<MeshRenderer>();
-		_meshRenderer.enabled = false;
+		_skinnedMeshRenderer = GetComponentInChildren<SkinnedMeshRenderer>();
+		_skinnedMeshRenderer.enabled = false;
 		
 		transform.position = startPositions[0].position;
 	}
@@ -49,13 +49,15 @@ public class Enemy : MonoBehaviour
 			return;
 		}
 
-		_meshRenderer.enabled = true;
+		_skinnedMeshRenderer.enabled = true;
 		_isMoving = true;
+		
+		transform.rotation = Quaternion.LookRotation(endPositions[_currentPositionIndex].position - transform.position);
 	}
 	
 	private void StopMoving()
 	{
-		_meshRenderer.enabled = false;
+		_skinnedMeshRenderer.enabled = false;
 		_isMoving = false;
 		
 		if (_currentPositionIndex + 1 < endPositions.Length)

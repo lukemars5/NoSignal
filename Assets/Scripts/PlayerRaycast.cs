@@ -1,15 +1,15 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerRaycast : MonoBehaviour
 {
     [SerializeField] private PlayerInput playerInput;
+    [SerializeField] private GameObject playerObject;
     
     public GameObject interactText;
     public float interactionDistance;
     public LayerMask layers;
-    
+
     private InputAction _interactAction;
 
     private void Awake()
@@ -17,33 +17,21 @@ public class PlayerRaycast : MonoBehaviour
         _interactAction = playerInput.actions["Interact"];
     }
 
-    void Update()
+    private void Update()
     {
+        interactText.SetActive(false);
+        
         if (Physics.Raycast(transform.position, transform.forward, out RaycastHit hit, interactionDistance, layers))
         {
-            // Prefer caching the component instead of calling GetComponent every frame as it's an expensive operation
-            // TryGetComponent allows you to cache the component (if it's valid) in one statement, the same as the Raycast above
-            if (hit.collider.gameObject.TryGetComponent(out Door door))
+            if (hit.collider.gameObject.TryGetComponent(out IInteractable interactable))
             {
                 interactText.SetActive(true);
+                
                 if (_interactAction.WasPressedThisFrame())
                 {
-                    door.openClose();
+                    interactable.Interact(playerObject);
                 }
             }
-            else
-            if (hit.collider.gameObject.TryGetComponent(out GeneralInteractable generalInteractable))
-            {
-                interactText.SetActive(true);
-                if (_interactAction.WasPressedThisFrame())
-                {
-                    generalInteractable.interact();
-                }
-            }
-        }
-        else
-        {
-            interactText.SetActive(false);
         }
     }
 }

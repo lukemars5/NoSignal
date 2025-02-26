@@ -2,22 +2,28 @@ using UnityEngine;
 
 public class ScareTrigger : MonoBehaviour
 {
-	private Material _material;
-	
+	private bool _hasTriggered;
+	private AudioSource _audioSource;
+
 	private void Awake()
 	{
-		_material = GetComponent<MeshRenderer>().material;
+		_audioSource = GetComponent<AudioSource>();
 	}
 
 	private void OnTriggerEnter(Collider other)
 	{
-		_material.color = new Color(0, 1, 0, 0.5f);
+		if (!other.CompareTag("Player") || _hasTriggered) return;
 		
 		Enemy.Instance.StartMoving();
+		_audioSource.Play();
+		
+		_hasTriggered = true;
+		
+		Invoke(nameof(Disable), _audioSource.clip.length);	// Ensure audio can fully play before disabling
 	}
 
-	private void OnTriggerExit(Collider other)
+	private void Disable()
 	{
-		_material.color = new Color(1, 0, 0, 0.5f);
+		gameObject.SetActive(false);
 	}
 }
