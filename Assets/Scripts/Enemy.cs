@@ -10,7 +10,6 @@ public class Enemy : MonoBehaviour
 	private int _currentPositionIndex;
 	private bool _isMoving;
 	private SkinnedMeshRenderer _skinnedMeshRenderer;
-	private Animator _animator;
 	
 	public static Enemy Instance { get; private set; }
 
@@ -29,8 +28,6 @@ public class Enemy : MonoBehaviour
 		_skinnedMeshRenderer.enabled = false;
 		
 		transform.position = startPositions[0].position;
-		
-		_animator = GetComponent<Animator>();
 	}
 
 	private void Update()
