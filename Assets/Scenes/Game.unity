@@ -38208,9 +38208,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lobbyDoor: {fileID: 1184298506}
-  firstRowMonitors: []
-  secondRowMonitors: []
-  thirdRowMonitors: []
+  firstRowMonitors:
+  - {fileID: 1334913484}
+  - {fileID: 1589241454}
+  - {fileID: 1918446460}
+  - {fileID: 544410612}
+  - {fileID: 1957217994}
+  secondRowMonitors:
+  - {fileID: 1968018225}
+  - {fileID: 1665695252}
+  - {fileID: 1195798086}
+  - {fileID: 1449129488}
+  - {fileID: 1217765128}
 --- !u!1001 &511071079
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -40911,7 +40920,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (1)
+      value: PuzzleMonitor (3)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -40924,6 +40933,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 544410608}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &544410612 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 544410608}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &544556257
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -53856,10 +53877,10 @@ Transform:
   m_Children:
   - {fileID: 721881589}
   - {fileID: 974926444}
-  - {fileID: 896648674}
-  - {fileID: 544410609}
   - {fileID: 1589241451}
   - {fileID: 1446722344}
+  - {fileID: 544410609}
+  - {fileID: 896648674}
   m_Father: {fileID: 1951979955}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &696710608
@@ -63239,7 +63260,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (1)
+      value: PuzzleMonitor (4)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -71696,7 +71717,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor
+      value: PuzzleMonitor (4)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -73877,7 +73898,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (3)
+      value: PuzzleMonitor (1)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -97193,7 +97214,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (4)
+      value: PuzzleMonitor (2)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -97206,6 +97227,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1195798082}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1195798086 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1195798082}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1195976316
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -99088,6 +99121,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1217612033}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1217765128 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 799335895}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1219696524
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -107171,19 +107216,13 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1333991624}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1334913480 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
+--- !u!114 &1334913484 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
     type: 3}
   m_PrefabInstance: {fileID: 901771826592209111}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1334913483
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1334913480}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
@@ -112136,10 +112175,10 @@ Transform:
   m_Children:
   - {fileID: 2147306819}
   - {fileID: 1541712416}
-  - {fileID: 799335896}
-  - {fileID: 1449129485}
   - {fileID: 917656049}
   - {fileID: 1195798083}
+  - {fileID: 1449129485}
+  - {fileID: 799335896}
   m_Father: {fileID: 1951979955}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1401059651
@@ -115962,7 +116001,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (3)
+      value: PuzzleMonitor (2)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -116036,7 +116075,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (2)
+      value: PuzzleMonitor (3)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -116049,6 +116088,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1449129484}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1449129488 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1449129484}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1449189042
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -128427,7 +128478,7 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: PuzzleMonitor (2)
+      value: PuzzleMonitor (1)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -128440,6 +128491,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1589241450}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1589241454 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1589241450}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1589245840
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -135946,6 +136009,18 @@ Transform:
   - {fileID: 1998841464}
   m_Father: {fileID: 1113783975}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1665695252 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 917656048}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1666011474
 GameObject:
   m_ObjectHideFlags: 0
@@ -155542,6 +155617,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1916304348}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1918446460 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1446722343}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1918737227
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -158969,6 +159056,18 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1956917290}
   m_Mesh: {fileID: 1335297628164780318, guid: dfca4ef48b49bf3408cdbd2616fc0d45, type: 3}
+--- !u!114 &1957217994 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 896648673}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1958621967
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -160017,6 +160116,18 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 1967914788}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1968018225 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1176976132632368962, guid: 836b9d4e8d19f0144adda5c225984ec2,
+    type: 3}
+  m_PrefabInstance: {fileID: 1541712415}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94d60532336ed114f9bb97004008abd8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1970925582
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -174644,16 +174755,12 @@ PrefabInstance:
     - target: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
         type: 3}
       propertyPath: m_Name
-      value: SM_Monitor_01
+      value: PuzzleMonitor
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4217127095134837999, guid: 836b9d4e8d19f0144adda5c225984ec2,
-        type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1334913483}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 836b9d4e8d19f0144adda5c225984ec2, type: 3}
 --- !u!1001 &2460157456796771852
 PrefabInstance:

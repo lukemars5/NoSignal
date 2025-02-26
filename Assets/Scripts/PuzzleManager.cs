@@ -11,12 +11,13 @@ public class PuzzleManager : MonoBehaviour
 
 	[Header("References - Office")]
 	[SerializeField] private Monitor[] firstRowMonitors;
-
 	[SerializeField] private Monitor[] secondRowMonitors;
-	[SerializeField] private Monitor[] thirdRowMonitors;
 
 	private int _activatedFuseBoxes;
 	private int _targetFuseBoxes;
+
+	private readonly int[] _firstRowColourOrder = { 0, 1, 1, 0, 1 };
+	private readonly int[] _secondRowColourOrder = { 2, 3, 2, 5, 4 };
 
 	private void Awake()
 	{
@@ -33,6 +34,11 @@ public class PuzzleManager : MonoBehaviour
 	private void Start()
 	{
 		_targetFuseBoxes = FindObjectsOfType<FuseBox>().Length;
+
+		if (firstRowMonitors.Length > _firstRowColourOrder.Length || secondRowMonitors.Length > _secondRowColourOrder.Length)
+		{
+			Debug.LogError("Monitor array length is greater than the colour order array length.");
+		}
 	}
 
 	private static void UnlockDoor(Door door)
@@ -48,5 +54,26 @@ public class PuzzleManager : MonoBehaviour
 		{
 			UnlockDoor(lobbyDoor);
 		}
+	}
+
+	public void CheckMonitors()
+	{
+		for (int i = 0; i < firstRowMonitors.Length; i++)
+		{
+			if (firstRowMonitors[i].CurrentColourIndex != _firstRowColourOrder[i])
+			{
+				return;
+			}
+		}
+
+		for (int i = 0; i < secondRowMonitors.Length; i++)
+		{
+			if (secondRowMonitors[i].CurrentColourIndex != _secondRowColourOrder[i])
+			{
+				return;
+			}
+		}
+
+		Debug.Log("Puzzle solved!");
 	}
 }

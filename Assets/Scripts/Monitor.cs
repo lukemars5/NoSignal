@@ -3,19 +3,18 @@ using Random = UnityEngine.Random;
 
 public class Monitor : MonoBehaviour, IInteractable
 {
-    private int _currentColourIndex;
-    private Color _currentColour;
+    public int CurrentColourIndex { get; private set; }
+    
     private MeshRenderer _meshRenderer;
 
     private void Awake()
     {
         _meshRenderer = GetComponent<MeshRenderer>();
-        _currentColour = _meshRenderer.materials[0].color;  // Change to 1 when separate tex set is added
     }
 
     private void Start()
     {
-        _currentColourIndex = Random.Range(0, PuzzleManager.Instance.PossibleColours.Length);
+        CurrentColourIndex = Random.Range(0, PuzzleManager.Instance.PossibleColours.Length);
         UpdateColour();
     }
 
@@ -26,11 +25,11 @@ public class Monitor : MonoBehaviour, IInteractable
 
     private void CycleColour()
     {
-        _currentColourIndex++;
+        CurrentColourIndex++;
         
-        if (_currentColourIndex >= PuzzleManager.Instance.PossibleColours.Length)
+        if (CurrentColourIndex >= PuzzleManager.Instance.PossibleColours.Length)
         {
-            _currentColourIndex = 0;
+            CurrentColourIndex = 0;
         }
         
         UpdateColour();
@@ -38,7 +37,8 @@ public class Monitor : MonoBehaviour, IInteractable
 
     private void UpdateColour()
     {
-        _currentColour = PuzzleManager.Instance.PossibleColours[_currentColourIndex];
-        _meshRenderer.materials[0].color = _currentColour;  // Change to 1 when separate tex set is added
+        _meshRenderer.materials[0].color = PuzzleManager.Instance.PossibleColours[CurrentColourIndex];  // Change to 1 when separate tex set is added
+
+        PuzzleManager.Instance.CheckMonitors();
     }
 }
