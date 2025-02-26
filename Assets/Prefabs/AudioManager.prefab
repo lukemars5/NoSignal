@@ -93,7 +93,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 545410203162505238, guid: 316c8d98170e25c4491e8c8519aa6baa,
     type: 2}
-  m_audioClip: {fileID: 8300000, guid: 3fc1344756ca11c4c863b003ec11ec93, type: 3}
+  m_audioClip: {fileID: 8300000, guid: f82788861d833994c9117bdda06c8816, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -222,10 +222,10 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 6777011457188385277, guid: 316c8d98170e25c4491e8c8519aa6baa,
     type: 2}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: 49c06d3d42fcd1b44a15ed859f4fc2df, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
-  m_Pitch: 1
+  m_Pitch: 0.52
   Loop: 1
   Mute: 0
   Spatialize: 0

@@ -595,7 +595,7 @@ MonoBehaviour:
   windowMenu: {fileID: 5429526875197906070}
   sceneToSwitchTo: Menu
   pauseMenu: {fileID: 5445929678173384264}
-  pauseGame: {fileID: 0}
+  PauseScript: {fileID: 0}
 --- !u!114 &6495455368543824248
 MonoBehaviour:
   m_ObjectHideFlags: 0

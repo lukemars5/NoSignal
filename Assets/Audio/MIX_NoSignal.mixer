@@ -20,7 +20,7 @@ AudioMixerController:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: AudioMixer
+  m_Name: MIX_NoSignal
   m_OutputGroup: {fileID: 0}
   m_MasterGroup: {fileID: 24300002}
   m_Snapshots:
@@ -89,7 +89,9 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 5070275586c13c44e8abec2ec93cfb2b
   m_FloatValues:
+    8ac4f1a4e93cd934389bee9525be2ae6: 0
     f48c7c1bcb67a0e4a875617bb8c528e8: -0.025776558
+    7c0fd13c27f562b4280c62c33f3d21e7: 0
   m_TransitionOverrides: {}
 --- !u!243 &545410203162505238
 AudioMixerGroupController:
