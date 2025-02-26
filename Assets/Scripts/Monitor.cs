@@ -10,6 +10,7 @@ public class Monitor : MonoBehaviour, IInteractable
     private void Awake()
     {
         _meshRenderer = GetComponent<MeshRenderer>();
+        _meshRenderer.materials[1].EnableKeyword("_EMISSION");
     }
 
     private void Start()
@@ -38,6 +39,7 @@ public class Monitor : MonoBehaviour, IInteractable
     private void UpdateColour()
     {
         _meshRenderer.materials[1].color = PuzzleManager.Instance.PossibleColours[CurrentColourIndex];
+        _meshRenderer.materials[1].SetColor("_EmissionColor", PuzzleManager.Instance.PossibleColours[CurrentColourIndex]);
 
         PuzzleManager.Instance.CheckMonitors();
     }
