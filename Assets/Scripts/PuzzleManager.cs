@@ -34,6 +34,9 @@ public class PuzzleManager : MonoBehaviour
 
 	private void Start()
 	{
+		QualitySettings.vSyncCount = 0;
+		Application.targetFrameRate = 240;
+		
 		_targetFuseBoxes = FindObjectsOfType<FuseBox>().Length;
 
 		if (firstRowMonitors.Length > _firstRowColourOrder.Length || secondRowMonitors.Length > _secondRowColourOrder.Length)
