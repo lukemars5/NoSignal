@@ -2,9 +2,8 @@ using UnityEngine;
 
 public class ScareTrigger : MonoBehaviour
 {
-	private Material _material;
 	private bool _isDebug;
-	private AudioSource audio;
+	private Material _material;
 	
 	private void Awake()
 	{
