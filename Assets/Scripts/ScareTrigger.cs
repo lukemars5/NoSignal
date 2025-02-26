@@ -19,7 +19,7 @@ public class ScareTrigger : MonoBehaviour
 		
 		_hasTriggered = true;
 		
-		Invoke(nameof(Disable), 3.0f);	// Ensure audio can fully play before disabling
+		Invoke(nameof(Disable), _audioSource.clip.length);	// Ensure audio can fully play before disabling
 	}
 
 	private void Disable()
