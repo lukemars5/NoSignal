@@ -112,11 +112,13 @@ public class PuzzleManager : MonoBehaviour
 		player.SetCanMove(false);
 		escapeScreen.SetActive(true);
 
-		Invoke(nameof(EndGame), 5f);
+		Invoke(nameof(EndGame), 2.5f);
 	}
 	
 	private void EndGame()
 	{
 		SceneManager.LoadScene(0);
+		Cursor.lockState = CursorLockMode.None;
+		Cursor.visible = true;
 	}
 }
