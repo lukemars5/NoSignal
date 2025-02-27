@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PuzzleManager : MonoBehaviour
 {
@@ -14,8 +15,12 @@ public class PuzzleManager : MonoBehaviour
 	[SerializeField] private Monitor[] firstRowMonitors;
 	[SerializeField] private Monitor[] secondRowMonitors;
 	
-	[Header("References - Lobby")]
+	[Header("References - Storage")]
+	[SerializeField] private PlayerMovement player;
 	[SerializeField] private Door storageDoor;
+
+	[Header("References")]
+	[SerializeField] private GameObject escapeScreen;
 
 	private int _activatedFuseBoxes;
 	private int _targetFuseBoxes;
@@ -100,5 +105,18 @@ public class PuzzleManager : MonoBehaviour
 		{
 			UnlockDoor(storageDoor);
 		}
+	}
+
+	public void FinishGame()
+	{
+		player.SetCanMove(false);
+		escapeScreen.SetActive(true);
+
+		Invoke(nameof(EndGame), 5f);
+	}
+	
+	private void EndGame()
+	{
+		SceneManager.LoadScene(0);
 	}
 }
