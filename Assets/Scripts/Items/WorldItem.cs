@@ -9,7 +9,7 @@ public class WorldItem : MonoBehaviour, IInteractable
         name = Item.ItemName;
     }
 
-    public void Interact(GameObject caller)
+    public virtual void Interact(GameObject caller)
     {
         if (caller.TryGetComponent(out Inventory inventory))
         {

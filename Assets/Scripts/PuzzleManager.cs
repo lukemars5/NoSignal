@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PuzzleManager : MonoBehaviour
 {
@@ -13,9 +14,18 @@ public class PuzzleManager : MonoBehaviour
 	[SerializeField] private Door officeDoor;
 	[SerializeField] private Monitor[] firstRowMonitors;
 	[SerializeField] private Monitor[] secondRowMonitors;
+	
+	[Header("References - Storage")]
+	[SerializeField] private PlayerMovement player;
+	[SerializeField] private Door storageDoor;
+
+	[Header("References")]
+	[SerializeField] private GameObject escapeScreen;
 
 	private int _activatedFuseBoxes;
 	private int _targetFuseBoxes;
+	private int _keycardsCollected;
+	private int _targetKeycards;
 
 	private readonly int[] _firstRowColourOrder = { 0, 1, 1, 0, 1 };
 	private readonly int[] _secondRowColourOrder = { 2, 3, 2, 5, 4 };
@@ -42,6 +52,12 @@ public class PuzzleManager : MonoBehaviour
 		if (firstRowMonitors.Length > _firstRowColourOrder.Length || secondRowMonitors.Length > _secondRowColourOrder.Length)
 		{
 			Debug.LogError("Monitor array length is greater than the colour order array length.");
+		}
+
+		foreach (Keycard keycard in FindObjectsOfType<Keycard>())
+		{
+			keycard.SetColour(PossibleColours[Random.Range(0 + _targetKeycards, PossibleColours.Length)]);
+			_targetKeycards++;
 		}
 	}
 
@@ -79,6 +95,30 @@ public class PuzzleManager : MonoBehaviour
 		}
 
 		UnlockDoor(officeDoor);
-		Debug.Log("Puzzle solved!");
+	}
+
+	public void KeycardCollected()
+	{
+		_keycardsCollected++;
+
+		if (_keycardsCollected == _targetKeycards)
+		{
+			UnlockDoor(storageDoor);
+		}
+	}
+
+	public void FinishGame()
+	{
+		player.SetCanMove(false);
+		escapeScreen.SetActive(true);
+
+		Invoke(nameof(EndGame), 2.5f);
+	}
+	
+	private void EndGame()
+	{
+		SceneManager.LoadScene(0);
+		Cursor.lockState = CursorLockMode.None;
+		Cursor.visible = true;
 	}
 }
